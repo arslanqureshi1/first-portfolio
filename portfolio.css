@@ -1,0 +1,232 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+header{
+    width: 100%;
+    position: fixed;
+}
+.navi{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    background-color: black;
+    height: 90px;
+}
+#h{
+    color: white;
+    margin-top: 32px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#a{
+    margin: auto 80px;
+    display: flex;
+    gap: 25px;
+    font-size: 20px;
+    
+}
+.navi a{
+    text-decoration: none;
+    color: white;
+}
+.navi a:hover{
+    color: orangered;
+    transition: .5s;
+    text-decoration-line: underline;
+}
+#b button{
+    margin-top: 30px;
+    height: 40px;
+    width: 150px;
+    border-radius: 12px;
+    border: 2px solid black;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: orangered;
+    transition: all 0.5s;
+}
+#b button:hover{
+    background-color:orange;
+}
+#b button a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+.view{
+    /* border: 2px solid black; */
+    margin-left: 95px;
+    margin-top: 200px;
+    margin-bottom: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.view p{
+    font-size: 49px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+}
+.view h1{
+    margin-bottom: 0px;
+}
+#small{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.pic img{
+    /* border: 5px solid sienna; */
+    height: 300px;
+    width: 220px;
+    border-radius: 100%;
+    margin: 200px 250px 0px 0px;
+    box-shadow: 0 0 12px rgb(87, 85, 85);
+}
+.page1{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+.btn{
+    height: 200px;
+}
+#btn1{
+    height: 60px;
+    width: 100px;
+    margin-right:20px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+#btn2{
+    height: 60px;
+    width: 150px;
+    font-size: 20px;
+    background-color: orangered;
+    cursor: pointer;
+    border: 2px solid black;
+    color: white;
+    border-radius: 10px;
+}
+#btn1:hover{
+    background-color: rgb(14, 12, 12);
+    box-shadow: 5px 5px 10px gray;
+    transition: 0.3s;
+}
+#btn2:hover{
+    background-color: rgb(223, 83, 32);
+    box-shadow: 5px 5px 10px gray;
+    transition: 0.3s;
+}
+.page2{
+    background-color: black;
+    height: 640px;
+    display: flex;
+}
+.pic2 img{
+    border: 1px solid white;
+    border-radius: 700%;
+    height: 350px;
+    width: 250px;
+    margin-top: 150px;
+    margin-left: 250px;
+    box-shadow: 0 0 15px orangered;
+    /* box-shadow: 0 0 15px orangered; */
+
+}
+.view2{
+    color: white;
+    margin-left: 90px;
+    margin-top: 220px;
+    height: 210px;
+}
+.view2 h1{
+    margin-bottom: 0px;
+}
+.view2 p{
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 0px; 
+    margin-bottom: 25px;
+
+}
+#smal{
+    font-size: 15px;
+}
+.view2 button{
+    height: 40px;
+    width: 150px;
+    color: white;
+    background-color: orangered;
+    border-radius:5px;
+    border: none;
+    font-size:20px;
+}
+.view2 button:hover{
+    background-color: rgb(240, 95, 42);
+    transition: 0.3s;   
+}
+.page3 h1{
+    padding-left:44%;
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+.page3 input{
+    height: 50px;
+    width: 40%;
+    margin-bottom: 30px;
+    margin-left: 390px;
+    border-radius: 12px;
+    padding-left: 20px;
+    background-color: rgb(226, 226, 226);
+    border: 1px solid black;
+}
+.page3 button{
+    margin-left: 590px;
+    height: 50px;
+    width: 150px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 50px;
+}
+#big{
+    height: 80px;
+    width: 39%;
+    margin-left: 390px;
+    border: 1px solid black;
+    border-radius: 12px;
+    background-color: rgb(226, 226, 226);
+    padding: 20px;
+    font-size: 18px;
+}
+footer{
+    height: 130px;
+    background-color: black;
+    color: white;
+}
+.text{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    
+}
+.icons{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-size: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+footer b{
+    display: flex;
+    justify-content: center;
+    margin-top: 7px;
+}
